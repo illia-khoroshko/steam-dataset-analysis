@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy>=2.2
+pyarrow>=21.0
+matplotlib>=3.10
+seaborn>=0.13
+wordcloud>=1.9
+scikit-learn>=1.7
+statsmodels>=0.14
+jupyter>=1.1
